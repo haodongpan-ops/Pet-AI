@@ -1,0 +1,5 @@
+{
+  "name": "PetBlood-AI Workbench",
+  "description": "Batch processing workbench for pet blood smear analysis with RBC density heatmaps and WBC classification.",
+  "requestFramePermissions": []
+}
