@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Output (keep directory structure via .gitkeep)
+output/daily_reports/*.xlsx
+output/charts/*.png
+
+# Logs
+logs/*.log
+
+# Secrets / local config overrides
+config/secrets.yaml
+.env
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
