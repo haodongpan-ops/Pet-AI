@@ -9,7 +9,8 @@
       "Bash(python -m py_compile src/notifiers/chart_generator.py)",
       "Bash(python -m py_compile src/notifiers/dingtalk_notifier.py)",
       "Bash(python -m py_compile src/notifiers/__init__.py)",
-      "Bash(python -c \":*)"
+      "Bash(python -c \":*)",
+      "Bash(gh auth:*)"
     ]
   }
 }
