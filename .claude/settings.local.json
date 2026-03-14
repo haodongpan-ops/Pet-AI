@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git -C \"C:/Users/Haodong Pan/OneDrive/Downloads/petAI/Pet-AI/.claude/worktrees/sad-hopper\" log --oneline -5)"
+      "Bash(git -C \"C:/Users/Haodong Pan/OneDrive/Downloads/petAI/Pet-AI/.claude/worktrees/sad-hopper\" log --oneline -5)",
+      "Bash(git config:*)"
     ]
   }
 }
