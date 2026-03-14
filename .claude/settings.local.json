@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"C:/Users/Haodong Pan/OneDrive/Downloads/petAI/Pet-AI/.claude/worktrees/sad-hopper\" log --oneline -5)",
+      "Bash(git config:*)",
+      "Bash(python -m py_compile src/processors/aggregator.py)",
+      "Bash(python -m py_compile src/processors/excel_reporter.py)",
+      "Bash(python -m py_compile src/processors/__init__.py)",
+      "Bash(python -m py_compile src/notifiers/chart_generator.py)",
+      "Bash(python -m py_compile src/notifiers/dingtalk_notifier.py)",
+      "Bash(python -m py_compile src/notifiers/__init__.py)",
+      "Bash(python -c \":*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}

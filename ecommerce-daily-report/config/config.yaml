@@ -1,0 +1,56 @@
+app:
+  log_level: INFO
+  output_dir: output
+  data_dir: data
+  history_file: data/sales_history.json
+  chart_lookback_days: 30
+  excel_enabled: true
+  chart_enabled: true
+  dingtalk_enabled: false   # set true when webhook configured
+
+fx_rates:
+  ZAR: 0.054
+  GBP: 1.27
+  EUR: 1.09
+  USD: 1.0
+  AUD: 0.64
+  CAD: 0.74
+
+dingtalk:
+  webhook_url: ""   # set your DingTalk webhook URL here
+  secret: ""        # optional HMAC secret
+
+collectors:
+  - platform: shopify
+    enabled: true
+    use_mock: false
+    rate_limit_rps: 2.0
+    max_retries: 3
+    retry_backoff_seconds: 2.0
+    credentials:
+      shop_domain: ""      # e.g. mystore.myshopify.com
+      access_token: ""     # shpat_xxx
+
+  - platform: amazon
+    enabled: true
+    use_mock: false
+    rate_limit_rps: 0.5
+    max_retries: 3
+    retry_backoff_seconds: 5.0
+    credentials:
+      refresh_token: ""
+      client_id: ""
+      client_secret: ""
+      marketplace_id: "ATVPDKIKX0DER"
+
+  - platform: takealot
+    enabled: true
+    use_mock: true
+    credentials:
+      api_key: ""
+
+  - platform: makro
+    enabled: true
+    use_mock: true
+    credentials:
+      api_key: ""
